@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>БРИТВА — премиальный барбершоп, стрижки и уход в Москве</title>
+  <meta name="description" content="Премиальный барбершоп «БРИТВА»: мужские стрижки, бороды, стайлинг и уход. Мастера с опытом, ежедневно с 10:00 до 22:00. Запись онлайн." />
+  <meta name="theme-color" content="#0b0b0e" />
+
+  <!-- Иконка вкладки: SVG для современных браузеров + PNG как запасной вариант -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate icon" type="image/png" sizes="64x64" href="favicon.png" />
+
+  <!-- Open Graph / Twitter: красивого предпросмотр ссылки в Telegram и других мессенджерах.
+       ВАЖНО: при публикации замените example.com на свой настоящий домен. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="БРИТВА — премиальный барбершоп" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="БРИТВА — премиальный барбершоп" />
+  <meta property="og:description" content="Стрижки, бороды, уход и стайлинг в атмосфере премиального барбершопа. Запись онлайн." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://example.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="БРИТВА — премиальный барбершоп" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="БРИТВА — премиальный барбершоп" />
+  <meta name="twitter:description" content="Стрижки, бороды, уход и стайлинг. Запись онлайн." />
+  <meta name="twitter:image" content="https://example.com/og-image.png" />
+
+  <!-- Шрифты из интернета. Если интернета нет, сайт всё равно будет работать с обычными шрифтами. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ссылка для клавиатурной навигации: появляется только при фокусе -->
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="БРИТВА — на главную">
+        <span class="logo__mark">Б</span>
+        <span class="logo__text">БРИТВА<span class="logo__dot">.</span></span>
+      </a>
+
+      <!-- Кнопка меню для телефона -->
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <a class="nav__link" href="#services">Услуги</a>
+        <a class="nav__link" href="#masters">Мастера</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+        <button class="btn btn--gold btn--small js-book" type="button">Записаться</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================== ГЛАВНЫЙ ЭКРАН ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Premium barber shop · с 2016 года</p>
+          <h1 class="hero__title">БРИТВА<span class="hero__title-dot">.</span></h1>
+          <p class="hero__lead">Стрижка — это не процедура. Это ритуал.</p>
+          <p class="hero__text">Классика и современность, точность до миллиметра и атмосфера, в которую хочется возвращаться. Ваш стиль — наша работа.</p>
+
+          <div class="hero__actions">
+            <button class="btn btn--gold js-book" type="button">
+              Записаться
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn--ghost" href="#services">Смотреть услуги</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat"><strong>8</strong><span>лет опыта</span></div>
+            <div class="stat"><strong>12</strong><span>мастеров</span></div>
+            <div class="stat"><strong>4.9</strong><span>рейтинг</span></div>
+          </div>
+        </div>
+
+        <!-- Декоративный «постер» без внешних картинок -->
+        <div class="hero__poster" aria-hidden="true">
+          <div class="poster__frame">
+            <div class="poster__inner">
+              <span class="poster__year">EST. 2016</span>
+              <span class="poster__monogram">Б</span>
+              <svg class="poster__scissors" viewBox="0 0 64 64" fill="none">
+                <circle cx="16" cy="48" r="8"/><circle cx="48" cy="48" r="8"/>
+                <path d="M21 42 50 9M43 42 14 9"/><circle cx="32" cy="26" r="3"/>
+              </svg>
+              <span class="poster__caption">THE ART OF GROOMING</span>
+            </div>
+          </div>
+          <div class="poster__badge">ПОСТОЯННО<br /><strong>ТОП-1</strong><br />В ГОРОДЕ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== УСЛУГИ ===================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Что мы делаем</p>
+            <h2 class="section__title">Наши услуги</h2>
+          </div>
+          <p class="section__intro">Каждая стрижка начинается с разговора. Мы подберём форму, которая подчёркивает вашу внешность и характер.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card reveal">
+            <span class="service-card__num">01</span>
+            <h3>Мужская стрижка</h3>
+            <p>Классика или современная форма — с учётом типа волос и структуры лица.</p>
+            <div class="service-card__foot">
+              <div><span class="price">3 500 ₽</span><span class="service-card__time">· 45 мин</span></div>
+              <button class="round-btn js-book" data-service="Мужская стрижка" type="button" aria-label="Записаться на мужскую стрижку">→</button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">02</span>
+            <h3>Стрижка + борода</h3>
+            <p>Идеальный ансамбль: причёска и аккуратно оформленная борода в одном визите.</p>
+            <div class="service-card__foot">
+              <div><span class="price">4 700 ₽</span><span class="service-card__time">· 70 мин</span></div>
+              <button class="round-btn js-book" data-service="Стрижка + борода" type="button" aria-label="Записаться на стрижку с бородой">→</button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">03</span>
+            <h3>Бритьё бороды</h3>
+            <p>Горячее полотенце, премиальное масло и безупречная линия.</p>
+            <div class="service-card__foot">
+              <div><span class="price">2 200 ₽</span><span class="service-card__time">· 30 мин</span></div>
+              <button class="round-btn js-book" data-service="Бритьё бороды" type="button" aria-label="Записаться на бритьё бороды">→</button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">04</span>
+            <h3>Стайлинг</h3>
+            <p>Укладка на каждый день или для особенного случая — с подбором средства.</p>
+            <div class="service-card__foot">
+              <div><span class="price">1 800 ₽</span><span class="service-card__time">· 25 мин</span></div>
+              <button class="round-btn js-book" data-service="Стайлинг" type="button" aria-label="Записаться на стайлинг">→</button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">05</span>
+            <h3>Уход и маска</h3>
+            <p>Восстановление волос и кожи головы: маска, массаж, профессиональный уход.</p>
+            <div class="service-card__foot">
+              <div><span class="price">1 500 ₽</span><span class="service-card__time">· 30 мин</span></div>
+              <button class="round-btn js-book" data-service="Уход и маска" type="button" aria-label="Записаться на уход">→</button>
+            </div>
+          </article>
+
+          <article class="service-card service-card--accent reveal">
+            <span class="service-card__num">06</span>
+            <h3>Комплекс «Выход»</h3>
+            <p>Стрижка, борода, уход и укладка. Полный образ за один визит.</p>
+            <div class="service-card__foot">
+              <div><span class="price">6 000 ₽</span><span class="service-card__time">· 120 мин</span></div>
+              <button class="round-btn js-book" data-service="Комплекс «Выход»" type="button" aria-label="Записаться на комплекс">→</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== МАСТЕРА ===================== -->
+    <section class="section masters" id="masters">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Команда</p>
+            <h2 class="section__title">Мастера</h2>
+          </div>
+          <p class="section__intro">Профи со стажем, которые любят своё дело. Выберите своего — или доверьтесь нам.</p>
+        </div>
+
+        <div class="masters-grid">
+          <article class="master-card reveal">
+            <div class="master-card__photo master-card__photo--1" aria-hidden="true"><span>АК</span></div>
+            <div class="master-card__body">
+              <h3>Артём Ковалёв</h3>
+              <p class="master-card__role">Старший барбер</p>
+              <p class="master-card__exp">Опыт 9 лет · классические стрижки</p>
+              <button class="text-btn js-book" data-master="Артём Ковалёв" type="button">Записаться <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="master-card reveal">
+            <div class="master-card__photo master-card__photo--2" aria-hidden="true"><span>МС</span></div>
+            <div class="master-card__body">
+              <h3>Максим Соколов</h3>
+              <p class="master-card__role">Барбер-стилист</p>
+              <p class="master-card__exp">Опыт 6 лет · бороды и бритьё</p>
+              <button class="text-btn js-book" data-master="Максим Соколов" type="button">Записаться <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="master-card reveal">
+            <div class="master-card__photo master-card__photo--3" aria-hidden="true"><span>ДВ</span></div>
+            <div class="master-card__body">
+              <h3>Даниил Волков</h3>
+              <p class="master-card__role">Мастер укладок</p>
+              <p class="master-card__exp">Опыт 5 лет · современные формы</p>
+              <button class="text-btn js-book" data-master="Даниил Волков" type="button">Записаться <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="master-card reveal">
+            <div class="master-card__photo master-card__photo--4" aria-hidden="true"><span>ИП</span></div>
+            <div class="master-card__body">
+              <h3>Илья Петров</h3>
+              <p class="master-card__role">Барбер</p>
+              <p class="master-card__exp">Опыт 4 года · уход и маски</p>
+              <button class="text-btn js-book" data-master="Илья Петров" type="button">Записаться <span>→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== КОНТАКТЫ ===================== -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Где нас найти</p>
+            <h2 class="section__title">Контакты</h2>
+          </div>
+          <p class="section__intro">Заходите на кофе и разговор о стиле. Мы рядом — в самом центре города.</p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-list reveal">
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+              <div><span class="contact-item__label">Адрес</span><p>г. Москва, ул. Лесная, 12<br />метро «Белорусская»</p></div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a15 15 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+              </div>
+              <div><span class="contact-item__label">Телефон</span><p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p></div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div><span class="contact-item__label">Часы работы</span><p>Ежедневно, 10:00 — 22:00</p></div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </div>
+              <div><span class="contact-item__label">Почта</span><p><a href="mailto:hello@britva.barbershop">hello@britva.barbershop</a></p></div>
+            </div>
+
+            <div class="contacts-list__actions">
+              <a class="btn btn--gold" href="tel:+79991234567">Позвонить</a>
+              <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B5%D1%81%D0%BD%D0%B0%D1%8F%2012" target="_blank" rel="noopener noreferrer">Построить маршрут ↗</a>
+            </div>
+          </div>
+
+          <!-- Стилизованная «карта» без внешних изображений -->
+          <div class="map-card reveal" role="img" aria-label="Схема расположения барбершопа: центр города, улица Лесная, 12">
+            <div class="map-card__grid" aria-hidden="true"></div>
+            <div class="map-card__road map-card__road--1" aria-hidden="true"></div>
+            <div class="map-card__road map-card__road--2" aria-hidden="true"></div>
+            <div class="map-card__pin">
+              <span>Б</span>
+              <div><strong>БРИТВА</strong><small>ул. Лесная, 12</small></div>
+            </div>
+            <span class="map-card__label">ЦЕНТР ГОРОДА · МЕТРО РЯДОМ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo" href="#home">
+        <span class="logo__mark">Б</span>
+        <span class="logo__text">БРИТВА<span class="logo__dot">.</span></span>
+      </a>
+      <p>Стиль начинается с деталей.</p>
+      <p class="footer__copy">© <span id="year">2026</span> БРИТВА. Вымышленный барбершоп для демонстрации сайта.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== ОКНО ЗАПИСИ ===================== -->
+  <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-close aria-label="Закрыть окно">×</button>
+
+      <!-- ФОРМА -->
+      <div class="modal__view" id="form-view">
+        <p class="eyebrow"><span class="eyebrow__line"></span> Онлайн-запись</p>
+        <h2 id="modal-title">Записаться в БРИТВУ</h2>
+        <p class="modal__hint">Оставьте данные — мы подтвердим время по телефону.</p>
+
+        <form id="booking-form">
+          <label>
+            <span>Ваше имя</span>
+            <input type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" required />
+          </label>
+          <label>
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" inputmode="tel" autocomplete="tel" required />
+          </label>
+          <label>
+            <span>Услуга</span>
+            <select name="service" id="service-select" required>
+              <option value="">Выберите услугу</option>
+              <option>Мужская стрижка</option>
+              <option>Стрижка + борода</option>
+              <option>Бритьё бороды</option>
+              <option>Стайлинг</option>
+              <option>Уход и маска</option>
+              <option>Комплекс «Выход»</option>
+            </select>
+          </label>
+          <label>
+            <span>Мастер</span>
+            <select name="master" id="master-select">
+              <option value="Любой мастер">Любой мастер</option>
+              <option>Артём Ковалёв</option>
+              <option>Максим Соколов</option>
+              <option>Даниил Волков</option>
+              <option>Илья Петров</option>
+            </select>
+          </label>
+          <label>
+            <span>Удобная дата</span>
+            <input type="date" name="date" id="date-input" required />
+          </label>
+          <label>
+            <span>Время</span>
+            <select name="time" required>
+              <option value="">Выберите время</option>
+              <option>10:00</option><option>11:00</option><option>12:00</option>
+              <option>13:00</option><option>14:00</option><option>15:00</option>
+              <option>16:00</option><option>17:00</option><option>18:00</option>
+              <option>19:00</option><option>20:00</option><option>21:00</option>
+            </select>
+          </label>
+
+          <button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
+          <p class="modal__note">Это демонстрационный сайт: заявка сохраняется только в вашем браузере и никуда не отправляется.</p>
+        </form>
+      </div>
+
+      <!-- УСПЕШНО -->
+      <div class="modal__view modal__success" id="success-view" hidden>
+        <div class="success-icon">✓</div>
+        <h2 id="success-title">Вы записаны!</h2>
+        <p id="success-text"></p>
+        <p class="modal__note">Это демонстрационная заявка: она не отправляется реальному барбершопу.</p>
+        <button class="btn btn--gold btn--full" type="button" data-close>Отлично</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
